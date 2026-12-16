@@ -38,6 +38,3 @@
 [submodule "rvcheck"]
 	path = rvcheck
 	url = https://github.com/guangchuangyu/rvcheck
-[submodule "shadowtext"]
-	path = shadowtext
-	url = https://github.com/guangchuangyu/shadowtext
